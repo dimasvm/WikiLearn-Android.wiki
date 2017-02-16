@@ -6,16 +6,16 @@ Dalam membuat aplikasi Android, ada beberapa tools (alat perang :D :D) yang ha
 
 ## 1. Install JDK
 
-_Hal pertama_ yang harus kamu lakukan jika ingin mengembangkan Aplikasi Android ialah menginstall JDK. Apa itu JDK ?
+_Hal pertama_ yang harus kamu lakukan jika ingin mengembangkan Aplikasi Android ialah menginstall JDK. Apa itu JDK ?  
 
-JDK (Java Development Kit) ialah sebuah perangkat lunak yang digunakan untuk melakukan proses kompilasi dari kode java ke bytecode yang dapat dimengerti dan dapat dijalankan oleh JRE (Java Runtime Envirotment).
+
+> JDK (Java Development Kit) ialah sebuah perangkat lunak yang digunakan untuk melakukan proses kompilasi dari kode java ke bytecode yang dapat dimengerti dan dapat dijalankan oleh JRE (Java Runtime Envirotment).
 
 Mungkin kalau bagi pemula, kamu sedikit bingung (bukan sedikit lagi, udah sepenuhnya bingung :D) — dengan penjelasan arti JDK diatas. 
 
 
-Baik begini saya jelaskan,,,
+Baik begini saya jelaskan,,,  
 
----
 
 Aplikasi Android itu di bangun dengan memakai Bahasa Pemrograman Java. Nah, karena pakai bahasa Java, maka untuk bisa memakai bahasa Java, dikomputer kita harus diiinstall JDK, dimana JDK ini berisi JVM (Java Virtual Machine), compiler dan source code yang dibutuhkan untuk dipakai/dirangkai kodenya sedemikian rupa untuk dijadikan aplikasi. 
 Adapun cara install JDK ialah :
