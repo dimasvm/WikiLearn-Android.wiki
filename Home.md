@@ -6,5 +6,5 @@ Adapun dari referensi wiki ini, pasti memiliki ketidaksempurnaan, baik dalam isi
 
 # Getting Started 
 **Masih baru untuk memulai belajar Android?** Pelajari dasar nya!
-* Baru dalam Dunia Pemrograman
+* [New Developer](https://github.com/aRay33/WikiLearn-Android/wiki/Beginner-Developer)
 
