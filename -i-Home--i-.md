@@ -8,3 +8,8 @@ Adapun dari referensi wiki ini, pasti memiliki ketidaksempurnaan, baik dalam isi
 **Masih baru untuk memulai belajar Android?** Pelajari dasar nya!
 * [New Developer](https://github.com/aRay33/WikiLearn-Android/wiki/Beginner-Developer)
 
+# Setting Up Environment
+Mengatur tools-tools yang dibutuhkan untuk permulaan belajar Android Studio
+[Tahap 1 : — Menginstall Tools yang dibutuhkan](https://github.com/aRay33/WikiLearn-Android/wiki/Tahap-1%C2%A0:%E2%80%8A%E2%80%94%E2%80%8AMenginstall-Tools-yang-dibutuhkan)
+[Tahap 2 : — Menjalankan Aplikasi Android Pertama]()
+
