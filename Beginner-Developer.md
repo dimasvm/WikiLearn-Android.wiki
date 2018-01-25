@@ -28,5 +28,5 @@ Untuk Back End Developer, maka teknologi yang harus dikuasai :
 ***
 
 Source Belajar : 
-1. HTML : [W3School](https://www.w3schools.com/html/), [Tutorials Point](https://www.tutorialspoint.com/html/)[Dunia Ilkom](http://www.duniailkom.com/tutorial-belajar-html-dasar-untuk-pemula/)
+1. HTML : [W3School](https://www.w3schools.com/html/), [Tutorials Point](https://www.tutorialspoint.com/html/), [Dunia Ilkom](http://www.duniailkom.com/tutorial-belajar-html-dasar-untuk-pemula/)
 2. CSS : 
