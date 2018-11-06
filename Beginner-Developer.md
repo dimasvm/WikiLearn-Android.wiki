@@ -13,8 +13,8 @@ Untuk pertama kalinya, anda harus memilih, teknologi apa yang ingin anda kuasai,
 
 ### WEB DEVELOPER
 Dalam dunia web developer, ada dua peran yang digunakan : 
-1. Front End Developer : Developer yang bertugas/bertanggung jawab terhadap kondisi **UI** (_User Interface_) dan **UX** (_User Experience_), bagaimana bentuk tampilan website, keindahanan, keselarasan dan nilai pengalaman user.
-2. Back End Developer : Developer yang bertugas/bertanggung jawab terhadap data website, bagaimana data terproses, performance, dan aliran data.
+1. _Front End Developer_ : Developer yang bertugas/bertanggung jawab terhadap kondisi **UI** (_User Interface_) dan **UX** (_User Experience_), bagaimana bentuk tampilan website, keindahanan, keselarasan dan nilai pengalaman user.
+2. _Back End Developer_ : Developer yang bertugas/bertanggung jawab terhadap data website, bagaimana data terproses, performance, dan aliran data.
 
 Untuk Front End Developer, maka teknologi yang harus dikuasai : 
 1. HTML -> Untuk kerangka website, format dokumen website
